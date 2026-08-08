@@ -32,3 +32,13 @@ htmlcov/
 .vscode/
 .DS_Store
 Thumbs.db
+
+# Keep tests and generated project documentation out of the code repository.
+tests/
+test_*.py
+*_test.py
+*.md
+!README.md
+/api.yaml
+*.dbml
+/backend/DATABASE_DIAGRAM.png
